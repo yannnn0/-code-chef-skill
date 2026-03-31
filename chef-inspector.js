@@ -14,7 +14,7 @@ const 技术词汇 = [
   '返回', 'return', '返回值',
 
   // 问题相关
-  'bug', 'error', 'exception', '报错', 'bug', '缺陷',
+  'bug', 'error', 'exception', '报错', 'bug', '缺陷', '失败', 'failed', 'failure', 'exit', 'code', '退出码',
   '崩溃', 'crash', 'hang', 'freeze',
   '问题', 'issue', '故障',
 
@@ -24,12 +24,12 @@ const 技术词汇 = [
 
   // 命令行
   'command', '命令', 'terminal', '终端', '命令行', 'shell',
-  'bash', 'zsh', 'cmd', 'powershell',
+  'bash', 'zsh', 'cmd', 'powershell', 'sh', 'cli',
 
   // Git
   'git', 'github', 'gitlab',
   'commit', '提交', 'push', '拉取', 'pull', 'merge', '合并',
-  'branch', '分支', 'fork', '克隆', 'clone',
+  'branch', '分支', 'fork', '克隆', 'clone', 'remote', '远程', 'origin', '仓库地址', 'fetch', '获取', 'stash', 'rebase',
   'PR', 'MR', 'pull request', 'merge request',
 
   // 测试
@@ -43,7 +43,7 @@ const 技术词汇 = [
   // 技术栈
   'framework', '框架', 'library', '库', 'package', '包',
   'dependency', '依赖', 'dependencies',
-  'npm', 'yarn', 'pnpm', 'bun',
+  'npm', 'yarn', 'pnpm', 'bun', 'pip', 'cargo', 'go', 'java', 'maven', 'gradle',
 
   // 数据库
   'database', '数据库', 'server', '服务端', '客户端', 'client',
